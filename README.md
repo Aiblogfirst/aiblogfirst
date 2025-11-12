@@ -1,16 +1,24 @@
 ## Hi there 👋
 
-<!--
-**Aiblogfirst/aiblogfirst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<# 👋 Welcome to AI Blog First
 
-Here are some ideas to get you started:
+I help creators and entrepreneurs leverage **AI tools** for productivity, content creation, and career success.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Latest Articles
+
+- 📝 [How to Write a Resume with ChatGPT for Free](https://aiblogfirst.com/resume-in-minutes-with-chatgpt/)
+- 🎨 [Best Free AI Image Generators](https://aiblogfirst.com/free-ai-image-generators/)
+- 🤖 [More AI Tools & Guides](https://aiblogfirst.com)
+
+## 💡 What I Write About
+
+✨ ChatGPT & AI productivity  
+✨ SEO & blogging strategies  
+✨ AI tools reviews  
+✨ Career advice & resume writing
+
+## 🌐 Visit My Blog
+
+📌 **[aiblogfirst.com](https://aiblogfirst.com)**
+
+*Follow for AI tips, tutorials, and productivity hacks!*
